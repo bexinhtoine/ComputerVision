@@ -1,0 +1,6 @@
+train: classifier_data/train/images
+val: classifier_data/test/images
+test: classifier_data/test/images
+
+nc: 4
+names: ['LOP', 'creck', 'porosity', 'slag']
